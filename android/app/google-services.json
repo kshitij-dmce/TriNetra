@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "749237561243",
+    "project_id": "trinetra-2ee4c",
+    "storage_bucket": "trinetra-2ee4c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:749237561243:android:e87d53f947390bb278e33e",
+        "android_client_info": {
+          "package_name": "com.example.trinetra"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDt8FpL-6UeDeiIS_HtGVyEB2jb0nCTUnQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
